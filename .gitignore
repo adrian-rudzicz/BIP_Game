@@ -1,15 +1,22 @@
+# Foldery generowane przez Unreal Engine
 Binaries/
+Build/
 DerivedDataCache/
 Intermediate/
 Saved/
-Build/
+Script/
+
+# Pliki IDE (Visual Studio / Rider)
 .vs/
+.idea/
 .vscode/
-*.VC.db
-*.opensdf
-*.opendb
-*.sdf
 *.sln
 *.suo
-*.xcodeproj
-*.xcworkspace
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Pliki tymczasowe i logi
+*.log
+*.tmp
