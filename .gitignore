@@ -1,4 +1,4 @@
-# Foldery generowane przez Unreal Engine
+# Unreal Engine generated folders
 Binaries/
 Build/
 DerivedDataCache/
@@ -6,7 +6,7 @@ Intermediate/
 Saved/
 Script/
 
-# Pliki IDE (Visual Studio / Rider)
+# IDE files
 .vs/
 .idea/
 .vscode/
@@ -17,6 +17,13 @@ Script/
 *.VC.db
 *.VC.opendb
 
-# Pliki tymczasowe i logi
+# Temporary files and logs
 *.log
 *.tmp
+
+# External heavy assets (Fab / Megascans)
+Content/Fab/
+Content/MSPresets/
+Content/Village/
+Content/LookoutTower/
+Content/FootstepsMiniPack/
